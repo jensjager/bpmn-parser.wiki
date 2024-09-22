@@ -1,4 +1,4 @@
-# Project Roles:
+## Project Roles:
 
 ### **Project Manager: Jens Jäger**
 
@@ -15,3 +15,15 @@ Responsible for writing test cases, verifying correctness, and ensuring that the
 ### **Documentation Lead: Morris Tann**
 
 Responsible for maintaining and organizing the Wiki, including meeting notes, requirements and documentation.
+
+***
+
+## Communication Means:
+
+### Internal Communication:
+* Platform: Discord
+* Frequency: Every other day stand-ups and weekly in-depth meetings
+
+### Customer Communication (Cybernetica):
+* Platform: Email and scheduled meetings
+* Frequency: TBD
