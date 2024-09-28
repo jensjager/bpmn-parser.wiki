@@ -1,5 +1,3 @@
-# Scope
-
 ## Iteration 1: Requirements Engineering and DSL Design (2 weeks, total hours estimate: 9999h)
 
 ### Goal:
