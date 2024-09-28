@@ -25,5 +25,5 @@ Responsible for maintaining and organizing the Wiki, including meeting notes, re
 * Frequency: Every other day stand-ups and weekly in-depth meetings
 
 ### Customer Communication (Cybernetica):
-* Platform: Email and scheduled meetings
-* Frequency: TBD
+* Platform: Email, jitsi meet and Signal
+* Frequency: Twice a week
