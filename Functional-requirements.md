@@ -1,4 +1,4 @@
-## **Must Haves**
+# **Must Haves**
 
 1. **Human-Readable Language for BPMN Elements**
    - *As a user, I want to define BPMN elements using a predefined human-readable language so that I can easily create process diagrams.*
@@ -40,7 +40,7 @@
    - *As a user, I want the system to provide meaningful error messages and feedback for incorrect inputs.*
    - Issue: [#34](https://github.com/jensjager/bpmn-parser/issues/34)
 
-## **Should Haves**
+# **Should Haves**
 
 8. **Sub-Processes**
    - *As a user, I want to create Sub-Processes to encapsulate complex activities within my processes.*
