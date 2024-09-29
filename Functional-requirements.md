@@ -1,5 +1,9 @@
 # **Must Haves**
 
+1. **Support defining BPMN elements using a human-readable language**
+   - *As a user, I want to define BPMN elements using a predefined human-readable language so that I can easily create process diagrams.*
+   - Issue: [#35](https://github.com/jensjager/bpmn-parser/issues/35)
+
 2. **Accurate Parsing of Input**
    - *As a user, I want the system to parse my human-readable input into BPMN elements accurately.*
    - Issue: [#2](https://github.com/jensjager/bpmn-parser/issues/2)
