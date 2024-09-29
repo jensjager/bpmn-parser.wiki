@@ -1,7 +1,7 @@
 ## Iteration 1: Requirements Engineering and DSL Design (2 weeks, total hours estimate: 50h)
 
 ### Goal:
-The goal of this iteration is to gather and refine all necessary functional and non-functional requirements and create the Domain-Specific Language (DSL) for BPMN semantics.
+The goal of this iteration is to gather and refine all necessary functional and non-functional requirements and start creating the Domain-Specific Language (DSL) for BPMN semantics.
 
 ### Activities:
 1. **Requirement Elicitation**:
@@ -30,7 +30,6 @@ The goal of this iteration is to gather and refine all necessary functional and 
 ### Deliverables:
 - Functional requirements document (user stories and detailed use cases).
 - Non-functional requirements document.
-- DSL syntax and specification.
 - Scope and prioritization document.
 
 ## Iteration 2: Complete Use Case Specification, Implementation of Core Features (3 weeks, total time)
