@@ -39,8 +39,8 @@ The goal of this iteration is to gather and refine all necessary functional and 
 The main goals of this iteration are (i) to implement the core functionality for creating and managing BPMN diagrams, and (ii) to complete the use case specifications.
 
 ### User Stories / Use Cases to Implement:
-1. Support defining BPMN elements using a human-readable language 
-2. Diagram Generation from Parsed Input
+1. [Support defining BPMN elements using a human-readable language](https://github.com/jensjager/bpmn-parser/issues/35)
+2. [Diagram Generation from Parsed Input](https://github.com/jensjager/bpmn-parser/issues/2)
 
 ### Tasks (based on the use case specifications of the two aforementioned use cases):
 
