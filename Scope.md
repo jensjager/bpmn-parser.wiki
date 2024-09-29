@@ -43,14 +43,22 @@ The main goals of this iteration are (i) to implement the core functionality for
 2.
 
 ### Tasks (based on the use case specifications of the two aforementioned use cases):
-- Implement the backend logic to save a BPMN diagram in the database. 
-  - Issues: [Issue 26](https://github.com/jensjager/bpmn-parser/issues/26)
-- Develop functionality to view a list of BPMN diagrams created by the user. 
-  - Issues: [Issue 28](https://github.com/jensjager/bpmn-parser/issues/28)
-- Implement validation for BPMN diagram creation to ensure it follows the correct syntax. 
-  - Issues: [Issue 29](https://github.com/jensjager/bpmn-parser/issues/29)
-- Add a feature to export BPMN diagrams in standard formats like BPMN XML. 
-  - Issues: [Issue 33](https://github.com/jensjager/bpmn-parser/issues/33)
+
+1. **[Implement Parser as a No-Std Rust Crate and Compile to WebAssembly](https://github.com/jensjager/bpmn-parser/issues/26)**
+   - This is crucial as it sets up the environment and ensures that the parser can run in a web browser, which is foundational for the project.
+
+2. **[Handle Invalid or Malicious Input Without Crashing](https://github.com/jensjager/bpmn-parser/issues/31)**
+   - Ensuring robustness against invalid input is essential to create a reliable parser that doesn't crash during unexpected conditions.
+
+3. **[Ensure Compatibility with BPMN 2.0 and External Tools](https://github.com/jensjager/bpmn-parser/issues/32)**
+   - Compatibility with BPMN 2.0 is critical to ensure that the parser can accurately interpret existing BPMN diagrams and integrate well with other tools.
+
+4. **[Export BPMN Diagrams in XML Format](https://github.com/jensjager/bpmn-parser/issues/33)**
+   - Being able to export BPMN diagrams is a core functionality that many users will expect, and it lays the groundwork for further features like import and visualization.
+
+5. **[Implement Data Objects and Data Stores](https://github.com/jensjager/bpmn-parser/issues/27)**
+   - This feature is important for representing data in BPMN diagrams, which enhances the richness of the modeling capabilities of the parser.
+
 
 ### Testing:
 - Conduct unit and integration testing for both Create and View BPMN Diagram functionality.
