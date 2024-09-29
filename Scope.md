@@ -32,3 +32,63 @@ The goal of this iteration is to gather and refine all necessary functional and 
 - Non-functional requirements document.
 - DSL syntax and specification.
 - Scope and prioritization document.
+
+## Iteration 2: Complete Use Case Specification, Implementation of Core Features (3 weeks, total time)
+
+### Goal:
+The main goals of this iteration are (i) to implement the core functionality for creating and managing BPMN diagrams, and (ii) to complete the use case specifications.
+
+### User Stories / Use Cases to Implement:
+1.
+2.
+
+### Tasks (based on the use case specifications of the two aforementioned use cases):
+- Implement the backend logic to save a BPMN diagram in the database. 
+  - Issues: [Issue 26](https://github.com/jensjager/bpmn-parser/issues/26)
+- Develop functionality to view a list of BPMN diagrams created by the user. 
+  - Issues: [Issue 28](https://github.com/jensjager/bpmn-parser/issues/28)
+- Implement validation for BPMN diagram creation to ensure it follows the correct syntax. 
+  - Issues: [Issue 29](https://github.com/jensjager/bpmn-parser/issues/29)
+- Add a feature to export BPMN diagrams in standard formats like BPMN XML. 
+  - Issues: [Issue 33](https://github.com/jensjager/bpmn-parser/issues/33)
+
+### Testing:
+- Conduct unit and integration testing for both Create and View BPMN Diagram functionality.
+
+### Deliverables:
+- Test reports for both functionalities.
+
+## Iteration 3: Implementation of Most of the Functionality (3 weeks)
+
+### Goal:
+The goal of this iteration is to implement the modification feature for BPMN diagrams, enabling users to make changes to existing diagrams efficiently.
+
+### User Stories / Use Cases to Implement:
+1. ...
+2. ...
+### Tasks:
+-...
+
+### Testing:
+-...
+### Deliverables:
+-...
+
+## Iteration 4: Final Features and Cleanup (3 weeks)
+
+### Goal:
+The goal of this iteration is to finalize all features for the BPMN diagram management system and clean up any outstanding issues.
+
+### User Stories / Use Cases to Implement:
+1. ...
+2. ...
+
+### Tasks:
+- Finalize the documentation for all features, including user and developer guides.
+- ...
+
+### Testing:
+-...
+
+### Deliverables:
+-...
