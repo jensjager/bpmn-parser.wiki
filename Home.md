@@ -7,3 +7,4 @@ Welcome to the bpmn-parser wiki!
 * [[Project Plan|https://github.com/jensjager/bpmn-parser/wiki/Project-Plan]]
 * [[Scope|https://github.com/jensjager/bpmn-parser/wiki/Scope]]
 * [[Use Cases|https://github.com/jensjager/bpmn-parser/wiki/Use-cases]]
+* [[Wireframe|https://github.com/jensjager/bpmn-parser/wiki/wireframe]]
