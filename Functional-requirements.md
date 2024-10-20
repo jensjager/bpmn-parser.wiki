@@ -7,10 +7,12 @@
 
 2. **Enforce Rules for BPMN Connections in the DSL**
    - *As a developer, I want to ensure that the DSL enforces correct rules for BPMN connections between tasks, events, and gateways to avoid invalid process definitions.*
+   - Issue: [#37](https://github.com/jensjager/bpmn-parser/issues/37)
 
 ### Should Haves
 1. **Support Flow, Conditions, and Optional Attributes in the DSL**
    - *As a developer, I want the DSL to support defining flow sequences, conditions for decision points, and optional attributes like descriptions, timeouts, or error handlers.*
+   - Issue: [#38](https://github.com/jensjager/bpmn-parser/issues/38)
 
 2. **Support Pools and Lanes in the DSL**
    - *As a developer, I want the DSL to support Pools and Lanes so that users can define participants and categorize activities by roles or departments.*
