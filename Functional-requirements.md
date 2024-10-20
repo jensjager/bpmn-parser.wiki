@@ -33,6 +33,7 @@
 
 2. **Validate DSL Input Files/Definitions**
    - *As a user, I want the system to validate DSL input files to ensure they conform to the defined syntax and rules, so that BPMN processes can be correctly generated.*
+   - Issue: [#39](https://github.com/jensjager/bpmn-parser/issues/39)
 
 ### Should Haves
 1. **Provide Error Feedback for Invalid DSL Files**
@@ -51,9 +52,11 @@
 ### Should Haves
 1. **Apply Transformation Rules During Parsing**
    - *As a parser, I want to apply transformation rules to ensure each DSL element (StartEvent, Task, Gateway, etc.) is accurately converted into a structured, intermediate BPMN representation.*
+   - Issue: [#40](https://github.com/jensjager/bpmn-parser/issues/40)
 
 2. **Handle Optional Attributes in the Parsing Process**
    - *As a parser, I want to handle optional attributes in the input (such as descriptions or conditions) and appropriately convert them into BPMN elements.*
+   - Issue: [#41](https://github.com/jensjager/bpmn-parser/issues/41)
 
 ---
 
@@ -62,18 +65,23 @@
 ### Must Haves
 1. **Assign X-Y Coordinates to Nodes**
    - *As a system, I want to assign precise X-Y coordinates to each BPMN node (task, event, gateway, etc.) to position them correctly in the diagram.*
+   - Issue: [#42](https://github.com/jensjager/bpmn-parser/issues/42)
 
 2. **Back-Edge Elimination**
    - *As a system, I want to perform back-edge elimination on the intermediate BPMN representation to ensure correct flow direction in the layout.*
+   - Issue: [#43](https://github.com/jensjager/bpmn-parser/issues/43)
 
 3. **Layering BPMN Elements**
    - *As a system, I want to organize BPMN elements (events, tasks, gateways) into distinct layers, ensuring that the layout is clear and visually comprehensible.*
+   - Issue: [#44](https://github.com/jensjager/bpmn-parser/issues/44)
 
 4. **Crossing Minimization**
    - *As a system, I want to minimize crossing lines between elements in the diagram to improve diagram readability.*
+   - Issue: [#45](https://github.com/jensjager/bpmn-parser/issues/45)
 
 5. **Assign X-Y Coordinates to Edge-Bend Points**
    - *As a system, I want to assign coordinates to edge-bend points to control the layout of connectors between elements in the diagram.*
+   - Issue: [#46](https://github.com/jensjager/bpmn-parser/issues/46)
 
 ---
 
@@ -82,9 +90,11 @@
 ### Should Haves
 1. **Store Layout Annotations**
    - *As a system, I want to store the layout annotations (X-Y positions of elements and flows) after the layouting process, so that the generated diagrams remain consistent.*
+   - Issue: [#47](https://github.com/jensjager/bpmn-parser/issues/47)
 
 2. **Validate Layout Annotations**
    - *As a system, I want to validate the layout annotations to ensure the generated diagram follows the correct BPMN standards and is visually clear.*
+   - Issue: [#48](https://github.com/jensjager/bpmn-parser/issues/48)
 
 ---
 
@@ -97,10 +107,12 @@
 
 2. **Ensure BPMN XML Conforms to Standards**
    - *As a system, I want to ensure that the BPMN XML generated from the intermediate representation conforms to the official BPMN standards, so it is interoperable with other tools.*
+   - Issue: [#49](https://github.com/jensjager/bpmn-parser/issues/49)
 
 ### Should Haves
 1. **Export BPMN XML File to Visual Format (SVG or Another Format)**
    - *As a user, I want to export the BPMN XML file to a visual format like SVG, so I can view the diagrams directly without relying on specialized tools.*
+   - Issue: [#50](https://github.com/jensjager/bpmn-parser/issues/50)
 
 ---
 
@@ -114,14 +126,12 @@
 ### Should Haves
 1. **Improve Error Handling in Parsing and Layouting**
    - *As a system, I want to improve error handling in the parsing and layouting phases, providing clear feedback when there are issues with the BPMN process definition.*
+   - Issue: [#51](https://github.com/jensjager/bpmn-parser/issues/51)
 
 2. **Add Support for Timer, Signal, and Error Events**
    - *As a user, I want to add Timer Events (time-based triggers), Signal Events (broadcast and receive), and Error Events (exception handling) to my BPMN processes.*
    - Issue: [#15](https://github.com/jensjager/bpmn-parser/issues/15)
-   - Issue: [#16](https://github.com/jensjager/bpmn-parser/issues/16)
-   - Issue: [#18](https://github.com/jensjager/bpmn-parser/issues/18)
 
 3. **Handle Complex BPMN Flows (e.g., Subprocesses)**
    - *As a user, I want the system to handle complex BPMN flows, including subprocesses, nested activities, and multi-instance tasks.*
    - Issue: [#8](https://github.com/jensjager/bpmn-parser/issues/8)
-   - Issue: [#21](https://github.com/jensjager/bpmn-parser/issues/21)
