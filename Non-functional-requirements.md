@@ -5,7 +5,8 @@
    - Issue: [#24](https://github.com/jensjager/bpmn-parser/issues/24)
 
 2. **Implement Parser as a No-Std Rust Crate and Compile to WebAssembly**
-   - *The parser must be implemented as a "no_std" Rust crate and compiled to WebAssembly. It must run efficiently in a web browser without requiring the Rust standard library. Additionally, the system must perform parsing within 100ms when compiled to WebAssembly.*
+   - *The system must be able to run in a web browser without requiring the Rust standard library.*
+   - *The system must perform parsing within 100ms when compiled to WebAssembly.*
    - Issue: [#26](https://github.com/jensjager/bpmn-parser/issues/26)
 
 3. **Handle Diagrams with up to 1000 Nodes with Minimal Performance Degradation**
