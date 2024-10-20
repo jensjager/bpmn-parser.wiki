@@ -45,3 +45,12 @@ We initiate the project by discussing requirements with the client, which are th
 
 ## Client Feedback and Delivery:
 We gather feedback through regular meetings, email updates, live demonstrations, and issue-tracking systems to ensure transparency. We consider a deliverable ready for customer review once it has been peer-reviewed, passes all tests, is documented, and demonstrates compliance with BPMN 2.0 standards. Regular feedback loops and discussions ensure that client expectations are met before formal delivery.
+
+## Meetings with customer
+23.09 - 4h
+25.09 - 5h
+27.09 - 3h
+02.10 - 1h
+07.10 - 1h
+09.10 - 2h
+15.10 - 4h
