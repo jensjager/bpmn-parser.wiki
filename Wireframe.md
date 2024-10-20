@@ -40,3 +40,8 @@ Output Example (MyProcess.bpmn):
 </bpmn:definitions>
 ```
 Explanation: The output file is a BPMN-compliant XML file that contains the elements defined in the custom DSL.
+
+
+Option for Graphical Representation
+
+Upload the output to bpmn.io.
