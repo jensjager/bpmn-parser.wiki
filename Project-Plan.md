@@ -6,15 +6,15 @@ Responsible for overall project management, communication with the customer (Cyb
 
 ### **Lead Developer: Albert Wihler**
 
-Oversees the technical aspects of the project, designs the architecture, and leads the development of the DSL and parser. Responsible for code quality and architectural decisions.
+Oversees the technical aspects of the project, designs the architecture, and leads the development of layouting. Responsible for code quality and architectural decisions.
 
-### **Quality Assurance: Andrei Tsistjakov**
+### **Quality Assurance and developer: Andrei Tsistjakov**
 
-Responsible for writing test cases, verifying correctness, and ensuring that the product meets non-functional requirements such as performance and usability.
+Ensures the layouting output is correctly converted to BPMN diagrams and writes test cases to verify correctness. He also ensures the product meets performance and usability requirements.
 
-### **Documentation Lead: Morris Tann**
+### **Documentation Lead and developer: Morris Tann**
 
-Responsible for maintaining and organizing the Wiki, including meeting notes, requirements and documentation.
+Responsible for maintaining and organizing the Wiki, including meeting notes, requirements and documentation. Additionally responsible for the layouting process.
 
 ***
 
@@ -29,6 +29,19 @@ Responsible for maintaining and organizing the Wiki, including meeting notes, re
 * Frequency: Twice a week
 
 ## Work process:
-This work process description outlines how we effectively communicate with the client and ensure their understanding of the project. We utilize visual tools like draw.io to create diagrams of the BPMN parser and domain-specific language (DSL) architecture, along with providing sample BPMN diagrams to illustrate the tool's capabilities. Our initial proposal includes requirements documentation, written descriptions via email, and regular meetings to clarify requirements and document verbal agreements. To secure client acceptance, we prepare formal documentation that details the tool's functionality, compliance with BPMN 2.0 standards, and provide sample results demonstrating the tool’s capabilities.
+This work process outlines how we effectively collaborate with the client, ensuring their understanding of the project goals. To visualize our work, we use tools like draw.io to create diagrams that represent the BPMN parser and the DSL architecture. Sample BPMN diagrams are regularly shared to demonstrate the capabilities of the tool.
 
-Internally, we operate with clearly defined team roles: Jens manages task allocation, Albert develops core functionality, Andrei handles testing, and Morris focuses on code reviews and documentation. The development process involves task allocation based on expertise, implementation following best practices, and rigorous testing, including snapshot and integration tests. A task is considered "DONE" when it meets acceptance criteria, passes all tests, is peer-reviewed, and is documented appropriately. We gather client feedback through regular meetings, email updates, live demonstrations, and an issue-tracking system to ensure transparency and accountability throughout the project. This structured approach enables us to deliver a high-quality product that meets client expectations.
+We initiate the project by discussing requirements with the client, which are then formalized in documentation and validated during meetings. Regular reviews help maintain transparency. To secure acceptance from the client, we deliver documentation that describes the functionality and BPMN 2.0 compliance of the tool, along with sample outputs for evaluation.
+
+## Internal Workflow:
+* **Task Assignment:** Jens allocates tasks based on expertise. Albert and Morris focus on the layouting process, Andrei ensures that the layout converts correctly into BPMN diagrams.
+* **Development:** The team follows best practices for implementation, testing, and documentation. Snapshot and integration tests are run to validate the correctness of each component.
+* **Testing:** Andrei is responsible for validating that all outputs meet the required BPMN standards.
+* **Completion Criteria:** A task is considered “DONE” when:
+  - It meets the agreed acceptance criteria.
+  - Passes all tests.
+  - Is peer-reviewed.
+  - Is documented appropriately.
+
+## Client Feedback and Delivery:
+We gather feedback through regular meetings, email updates, live demonstrations, and issue-tracking systems to ensure transparency. We consider a deliverable ready for customer review once it has been peer-reviewed, passes all tests, is documented, and demonstrates compliance with BPMN 2.0 standards. Regular feedback loops and discussions ensure that client expectations are met before formal delivery.
