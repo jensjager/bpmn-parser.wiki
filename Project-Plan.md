@@ -48,9 +48,15 @@ We gather feedback through regular meetings, email updates, live demonstrations,
 
 ## Meetings with customer
 23.09 - 4h
+
 25.09 - 5h
+
 27.09 - 3h
+
 02.10 - 1h
+
 07.10 - 1h
+
 09.10 - 2h
+
 15.10 - 4h
