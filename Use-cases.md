@@ -1,5 +1,5 @@
-# Use cases
-## Use Case UC1 ~ Define BPMN Elements Using Human-Readable Language
+# USE CASES
+# Use Case UC1 ~ Define BPMN Elements Using Human-Readable Language
 
 ### Related Requirements:
 * As a user, I want to define BPMN elements using a predefined human-readable language so that I can easily create process diagrams.
@@ -64,6 +64,7 @@ The user has access to the predefined DSL format, meaning:
 
 5b. If the system encounters an unexpected error (e.g., server or internal error), an error message is displayed, and the process definition is not saved.
 
+---
 
 # Use Case UC2 ~ Generate BPMN Diagram
 
@@ -123,6 +124,8 @@ The user has access to the predefined DSL format, meaning:
    * The system informs the user of the specific issues.
    * Suggestions for resolving the issues are provided.
    * The user edits the process definition and resubmits, returning to step 1.
+
+---
 
 # Use Case UC3 ~ Support Data Objects and Data Stores in the DSL
 
@@ -570,3 +573,189 @@ The user has access to the predefined DSL format, meaning:
 
 ## Exceptional Flows:
 **3b.** If the storage of annotations fails, the system retries or logs an error for manual resolution.
+
+# Use Case UC15 ~ Enforce Rules for BPMN Connections in the DSL
+
+## Related Requirements:
+* As a developer, I want to ensure that the DSL enforces correct rules for BPMN connections between tasks, events, and gateways to avoid invalid process definitions.
+
+## Initiating Actor:
+* Developer
+
+## Actor's Goal:
+* Ensure that the DSL enforces BPMN connection rules, avoiding invalid workflows.
+
+## Participating Actors:
+* None
+
+## Value:
+* The DSL prevents the creation of invalid BPMN process definitions by enforcing proper connections between elements.
+
+## Preconditions:
+* The DSL is in use for defining BPMN elements.
+* Basic syntax and connection rules are defined in the DSL.
+
+## Postconditions:
+* The system enforces correct connections between BPMN elements in the process definition.
+
+## Flows of Events for Main Success Scenario:
+1. The developer adds rules to the DSL to ensure valid BPMN connections (e.g., tasks must connect to events or gateways).
+2. The system validates BPMN process definitions to ensure elements are properly connected.
+3. The system rejects invalid BPMN definitions and provides error messages if rules are violated.
+
+## Alternative Flows:
+**3a.** The user defines complex workflows (e.g., subprocesses), and the system enforces connection rules for these elements as well.
+
+## Exceptional Flows:
+**3b.** If a process definition violates BPMN connection rules, the system provides feedback with specific error details for corrections.
+
+---
+
+# Use Case UC16 ~ Support Pools and Lanes in the DSL
+
+## Related Requirements:
+* As a developer, I want the DSL to support Pools and Lanes so that users can define participants and categorize activities by roles or departments.
+
+## Initiating Actor:
+* Developer
+
+## Actor's Goal:
+* Allow users to categorize process activities by defining Pools and Lanes in their BPMN process using the DSL.
+
+## Participating Actors:
+* None
+
+## Value:
+* The ability to define Pools and Lanes allows users to model responsibilities and departments within BPMN processes.
+
+## Preconditions:
+* The DSL supports defining BPMN elements.
+* Users want to define roles and departments for the activities in their BPMN process.
+
+## Postconditions:
+* Users can define Pools and Lanes in their BPMN process using the DSL.
+
+## Flows of Events for Main Success Scenario:
+1. The developer adds support for Pools and Lanes to the DSL.
+2. The user defines Pools and Lanes to categorize activities by roles or departments in their process.
+3. The system validates the BPMN process, ensuring correct Pool and Lane definitions.
+4. The system generates the BPMN diagram, including Pools and Lanes.
+
+## Alternative Flows:
+**3a.** The user defines multiple Pools and Lanes, and the system correctly validates and renders them in the BPMN diagram.
+
+## Exceptional Flows:
+**3b.** If the user defines Pools and Lanes incorrectly, the system provides feedback and prompts for correction.
+
+---
+
+# Use Case UC17 ~ Handle Optional Attributes in the Parsing Process
+
+## Related Requirements:
+* As a parser, I want to handle optional attributes in the input (such as descriptions or conditions) and appropriately convert them into BPMN elements.
+
+## Initiating Actor:
+* System
+
+## Actor's Goal:
+* Handle and process optional attributes in the DSL (e.g., descriptions, timeouts) during parsing.
+
+## Participating Actors:
+* None
+
+## Value:
+* Ensures that all optional attributes are included in the BPMN process representation, enhancing the accuracy and completeness of the model.
+
+## Preconditions:
+* The user has defined optional attributes in the DSL file (e.g., descriptions, conditions).
+* The system supports optional attributes in BPMN elements.
+
+## Postconditions:
+* The optional attributes are parsed and included in the BPMN process definition.
+
+## Flows of Events for Main Success Scenario:
+1. The system parses the DSL file.
+2. The system identifies and processes optional attributes attached to BPMN elements.
+3. The optional attributes are converted into BPMN-compatible elements and stored in the intermediate representation.
+
+## Alternative Flows:
+**3a.** If the user defines additional custom attributes, the system processes them according to custom rules.
+
+## Exceptional Flows:
+**3b.** If optional attributes are defined incorrectly, the system provides error feedback for corrections.
+
+---
+
+# Use Case UC18 ~ Support Flow, Conditions, and Optional Attributes in the DSL
+
+## Related Requirements:
+* As a developer, I want the DSL to support defining flow sequences, conditions for decision points, and optional attributes like descriptions, timeouts, or error handlers.
+
+## Initiating Actor:
+* Developer
+
+## Actor's Goal:
+* Allow the DSL to support flow sequences, conditions, and optional attributes for more complex BPMN process definitions.
+
+## Participating Actors:
+* None
+
+## Value:
+* Allowing users to define more complex flows and optional attributes in their BPMN processes provides flexibility and detail in process modeling.
+
+## Preconditions:
+* The DSL supports basic BPMN element definitions.
+* The DSL is flexible enough to support additional attributes and conditions.
+
+## Postconditions:
+* The DSL allows users to define sequences, conditions, and optional attributes like timeouts and error handlers.
+
+## Flows of Events for Main Success Scenario:
+1. The developer adds support for flow sequences and conditions (e.g., "if-else" logic) in the DSL.
+2. The developer allows users to define optional attributes such as descriptions or error handlers for each BPMN element.
+3. The system validates the process definition and stores the BPMN process with optional attributes.
+
+## Alternative Flows:
+**3a.** The user defines custom attributes for BPMN elements, and the system supports these attributes.
+
+## Exceptional Flows:
+**3b.** If an optional attribute is incorrectly defined, the system provides an error message and prompts the user to correct it.
+
+---
+
+# Use Case UC19 ~ Generate BPMN XML from Intermediate Representation
+
+## Related Requirements:
+* As a system, I want to convert the intermediate BPMN representation (with layout annotations) into a BPMN XML file so that users can access it in a standard format.
+
+## Initiating Actor:
+* System
+
+## Actor's Goal:
+* Convert the parsed BPMN structure into a standard BPMN XML format.
+
+## Participating Actors:
+* None
+
+## Value:
+* The BPMN XML format allows users to export and share the BPMN process across different tools that support the BPMN 2.0 standard.
+
+## Preconditions:
+* The intermediate BPMN structure has been generated.
+* The system supports BPMN XML conversion.
+
+## Postconditions:
+* The BPMN XML file is generated and stored or exported for user access.
+
+## Flows of Events for Main Success Scenario:
+1. The system retrieves the intermediate BPMN structure and layout annotations.
+2. The system converts the BPMN structure into BPMN XML.
+3. The system ensures that the BPMN XML conforms to the BPMN 2.0 standard.
+4. The BPMN XML file is saved or made available for download/export.
+
+## Alternative Flows:
+**3a.** The user exports the BPMN XML directly into a visual format like SVG for immediate viewing.
+
+## Exceptional Flows:
+**3b.** If the BPMN XML file contains errors, the system provides feedback for correcting the intermediate representation.
+
