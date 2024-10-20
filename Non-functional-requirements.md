@@ -5,7 +5,7 @@
    - Issue: [#24](https://github.com/jensjager/bpmn-parser/issues/24)
 
 2. **Implement Parser as a No-Std Rust Crate and Compile to WebAssembly**
-   - *The parser shall be implemented as a “no_std” Rust crate and shall compile to WebAssembly (WASM), running correctly in a web browser.*
+   - *The parser must be implemented as a "no_std" Rust crate and compiled to WebAssembly. It must run efficiently in a web browser without requiring the Rust standard library. Additionally, the system must perform parsing within 100ms when compiled to WebAssembly.*
    - Issue: [#26](https://github.com/jensjager/bpmn-parser/issues/26)
 
 3. **Handle Diagrams with up to 1000 Nodes with Minimal Performance Degradation**
@@ -17,17 +17,18 @@
    - Issue: [#28](https://github.com/jensjager/bpmn-parser/issues/28)
 
 5. **Provide Detailed Error Messages for Incorrect Input**
-   - *The parser must provide detailed error messages, including the line and column where the error occurred.*
+   - *The parser must provide detailed error messages, including the line and column where the error occurred, a description of the error, and, where applicable, suggestions on how to resolve the issue.*
    - Issue: [#29](https://github.com/jensjager/bpmn-parser/issues/29)
 
 6. **Handle Invalid or Malicious Input Without Crashing**
-   - *The parser shall handle invalid or malicious input without crashing or exhibiting undefined behavior. It should successfully pass at least 99% of fuzz testing cases.*
+   - *The parser shall handle invalid or malicious input without crashing or exhibiting undefined behavior. It should return specific error messages detailing the nature of the input issue and halt processing when such input is encountered. The parser must pass at least 99% of fuzz testing cases.
+Additionally, "malicious" input refers to deliberately malformed or harmful data aimed at causing system failure or exploiting vulnerabilities.*
    - Issue: [#31](https://github.com/jensjager/bpmn-parser/issues/31)
 
 # Should-haves
 
 1. **Ensure Compatibility with BPMN 2.0 and External Tools**
-   - *The language must be compatible with existing BPMN 2.0 specifications and able to integrate with external layout engines and diagram visualization tools, ensuring seamless transition from text-based to visual BPMN representations.*
+   - *The language must fully comply with the BPMN 2.0 specifications and integrate with external layout engines such as Camunda Modeler or bpmn.io. The system must generate valid BPMN XML files that can be directly imported into visualization tools without requiring manual modifications, ensuring a seamless transition from text-based to visual BPMN representations.*
    - Issue: [#32](https://github.com/jensjager/bpmn-parser/issues/32)
 
 
