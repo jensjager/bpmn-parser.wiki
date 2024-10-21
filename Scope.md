@@ -68,34 +68,62 @@ The main goals of this iteration are (i) to implement the core functionality for
 ## Iteration 3: Implementation of Most of the Functionality (3 weeks)
 
 ### Goal:
-The goal of this iteration is to implement the modification feature for BPMN diagrams, enabling users to make changes to existing diagrams efficiently.
+Implement the core modification and parsing functionalities for BPMN diagrams.
 
 ### User Stories / Use Cases to Implement:
-1. ...
-2. ...
+- **Modify BPMN Diagrams:** Implement the ability to modify BPMN diagrams after creation.
+  - [Issue #27](https://github.com/jensjager/bpmn-parser/issues/27)
+- **Task Parsing:** Implement the parser for handling BPMN tasks.
+  - [Issue #2](https://github.com/jensjager/bpmn-parser/issues/2)
+- **Event Parsing:** Implement the parser for handling BPMN events (start/end).
+  - [Issue #2](https://github.com/jensjager/bpmn-parser/issues/2)
+- **Exclusive Gateway Parsing:** Implement the parser for exclusive gateways.
+  - [Issue #2](https://github.com/jensjager/bpmn-parser/issues/2)
+
 ### Tasks:
--...
+- Implement task, event, and gateway parsing as part of the core DSL parser.
+- Refine parsing rules to handle nested structures and complex flows.
+- Add error handling for invalid BPMN syntax in DSL definitions.
+  - [Issue #39](https://github.com/jensjager/bpmn-parser/issues/39)
+- Validate parsed BPMN definitions against BPMN 2.0 rules.
+  - [Issue #49](https://github.com/jensjager/bpmn-parser/issues/49)
+- Conduct unit testing for all parser functionalities.
 
 ### Testing:
--...
+- Conduct unit and integration testing for parsing BPMN diagrams, tasks, events, and gateways.
+
 ### Deliverables:
--...
+- Parser functionality for tasks, events, and exclusive gateways.
+- Unit test results for the core parser functions.
+
+---
 
 ## Iteration 4: Final Features and Cleanup (3 weeks)
 
 ### Goal:
-The goal of this iteration is to finalize all features for the BPMN diagram management system and clean up any outstanding issues.
+Finalize all remaining BPMN features, clean up code, and prepare for final testing and documentation.
 
 ### User Stories / Use Cases to Implement:
-1. ...
-2. ...
+- **Complex BPMN Parsing:** Implement support for complex BPMN elements, including subprocesses, nested tasks, and multi-instance tasks.
+  - [Issue #8](https://github.com/jensjager/bpmn-parser/issues/8)
+- **BPMN XML Generation:** Finalize the BPMN XML generation from the intermediate representation.
+  - [Issue #33](https://github.com/jensjager/bpmn-parser/issues/33)
+- **Error Handling:** Improve error feedback for invalid BPMN flows and provide clear user feedback.
+  - [Issue #29](https://github.com/jensjager/bpmn-parser/issues/29)
+  - [Issue #51](https://github.com/jensjager/bpmn-parser/issues/51)
 
 ### Tasks:
-- Finalize the documentation for all features, including user and developer guides.
-- ...
+- Finalize the parser for complex BPMN elements (subprocesses, multi-instance tasks).
+- Implement final error handling improvements.
+- Finalize BPMN XML generation and ensure it conforms to BPMN 2.0 standards.
+  - [Issue #49](https://github.com/jensjager/bpmn-parser/issues/49)
+- Prepare final documentation for developers and users.
 
 ### Testing:
--...
+- Conduct final integration tests across all BPMN elements and flows.
+- Validate BPMN XML generation and ensure compatibility with BPMN standards.
 
 ### Deliverables:
--...
+- Complete BPMN parser with support for all essential elements.
+- Generated BPMN XML output with layout annotations.
+- Final project documentation and user guide.
