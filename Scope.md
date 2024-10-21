@@ -73,6 +73,8 @@ Implement the core modification and parsing functionalities for BPMN diagrams.
 ### User Stories / Use Cases to Implement:
 - **Modify BPMN Diagrams:** Implement the ability to modify BPMN diagrams after creation.
   - [Issue #27](https://github.com/jensjager/bpmn-parser/issues/27)
+- **Implement new DSL:** Support defining BPMN elements using a human-readable language.
+  - [Issue #35](https://github.com/jensjager/bpmn-parser/issues/35)
 
 ### Tasks:
 - Implement task, event, and gateway parsing as part of the core DSL parser.
