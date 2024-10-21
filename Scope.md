@@ -6,7 +6,7 @@ The goal of this iteration is to gather and refine all necessary functional and 
 ### Activities:
 1. **Requirement Elicitation**:
    - Conduct meetings and discussions with the client to gather both functional and non-functional requirements for BPMN DSL. 
-     - Issues: [Issue 12](https://github.com/jensjager/bpmn-parser/issues/12), [Issue 11](https://github.com/jensjager/bpmn-parser/issues/11), [Issue 9](https://github.com/jensjager/bpmn-parser/issues/9).
+     - Issues: [Issue 12](https://github.com/jensjager/bpmn-parser/issues/12), [Issue 11](https://github.com/jensjager/bpmn-parser/issues/11).
    - Review existing solutions and documentation.
      - Issues: [Issue 32](https://github.com/jensjager/bpmn-parser/issues/32).
 
