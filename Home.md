@@ -8,3 +8,4 @@ Welcome to the bpmn-parser wiki!
 * [[Scope|https://github.com/jensjager/bpmn-parser/wiki/Scope]]
 * [[Use Cases|https://github.com/jensjager/bpmn-parser/wiki/Use-cases]]
 * [[Wireframe|https://github.com/jensjager/bpmn-parser/wiki/wireframe]]
+* [[Demo presentation slides|https://github.com/jensjager/bpmn-parser/wiki/Demo-presentation-slides]
