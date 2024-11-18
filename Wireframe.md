@@ -6,8 +6,8 @@ Input Example (MyProcess.txt):
 
 
 ```
-- Start Event
-- Middle Event
+# Start Event
+# Middle Event
 . End Event
 ```
 Explanation: The user describes the business process in a plain-text format that adheres to the custom DSL rules.
