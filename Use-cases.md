@@ -2,8 +2,7 @@
 
 ### Related Requirements:
 * As a user, I want to define BPMN elements using a predefined human-readable language so that I can easily create process diagrams.
-* As a user, I want to define Start Events, End Events, Tasks, Gateways, Pools, Lanes, Data Objects, and other BPMN elements in my input language.
-* As a user, I want to define optional attributes such as descriptions, timeouts, and error handlers.
+* As a user, I want to define Start Events, End Events, Tasks, Gateways, Pools, Lanes, and other BPMN elements in my input language.
 
 ### Initiating Actor:
 * User
@@ -19,18 +18,18 @@
 
 ### Preconditions:
 * The user has access to the BPMN DSL documentation, which includes syntax rules and examples for defining BPMN elements (e.g., tasks, events, gateways).
-* The user has installed the `bpmn-parser` and `bpmn-to-image` tools or has access to an equivalent environment for processing BPMN DSL files.
+* The user has installed the `bpmn-parser` and `bpmn-to-image` tools.
 * The user has a text editor to write the BPMN DSL code and knows how to execute terminal commands for parsing and generating diagrams.
 
 ### Postconditions:
 * The user's BPMN process definition is saved in a file (e.g., `input.txt`).
 * The system validates the syntax of the BPMN DSL and generates:
   * A corresponding BPMN XML file (`input.bpmn`).
-  * A visual representation in PNG or SVG format, as specified by the user.
+  * A visual representation in PNG or SVG format, if specified by the user.
 
 ### Flows of Events for Main Success Scenario:
 1. The user opens their text editor and writes the BPMN process definition using the human-readable DSL.
-2. The user includes all required elements, such as Start Events, Tasks, Gateways, and End Events, and optional attributes (e.g., descriptions, timeouts).
+2. The user includes all required elements, such as Start Events, Tasks, Gateways, and End Events, and optional attributes.
 3. The user saves the process definition in a file (e.g., `input.txt`).
 4. The user runs the `bpmn-parser` command in the terminal to parse the input file and generate output files.
 
@@ -53,24 +52,20 @@
 7. The system displays a confirmation message to the user.
 
 ### Alternative Flows:
-* **3a.** The user selects a predefined template to assist in writing the process definition.
-  * The system provides a template for basic process definitions.
-  * The user modifies the template as needed and proceeds to step 3.
-
-* **3b.** The user requests help with syntax.
+* **3a.** The user requests help with syntax.
   * The user consults the BPMN DSL documentation for guidance.
   * The user corrects their input and returns to step 3.
 
 ### Exceptional Flows:
 * **5a.** The user submits an empty or incomplete process definition.
-  * The system displays an error message: "Input cannot be empty or incomplete."
+  * The system displays an error message.
   * The user revises the input and returns to step 3.
 
 * **5b.** The user enters invalid syntax in the process definition.
-  * The system highlights syntax errors and provides explanatory messages.
+  * The system highlights syntax errors.
   * The user corrects the errors and resubmits.
 
-* **5c.** The system encounters an unexpected error during validation or generation.
+* **5c.** The system encounters an unexpected error during generation.
   * An error message is displayed.
   * The user's process definition is not saved.
   * The user retries or reports the issue.
@@ -107,22 +102,14 @@
 
 ### Flows of Events for Main Success Scenario:
 1. The system retrieves the user's submitted process definition.
-2. The system parses the DSL input and identifies BPMN elements (e.g., Tasks, Events, Gateways, Pools, Lanes, Data Objects).
-3. The system validates the sequence and relationships between BPMN elements:
-    * Checks proper syntax and connections.
-    * Verifies that optional attributes are consistent (e.g., conditions, descriptions).
-4. If validation succeeds:
+2. The system parses the DSL input and identifies BPMN elements (e.g., Tasks, Events, Gateways, Pools, Lanes).
+3. If parsing succeeds:
     * The system generates the BPMN XML file (e.g., `input.bpmn`).
-    * The system generates the visual diagram file in the specified format (`input.png` or `input.svg`).
-5. The system provides the files for the user to download or view.
-
-### Alternative Flows:
-* **3a.** Minor syntax warnings are detected during parsing.
-  * The system highlights the warnings but completes the parsing process.
-  * The user can proceed or correct the issues.
+    * The system generates the visual diagram file in the specified format if the parameter is provided (`input.png` or `input.svg`).
+4. The system provides the files for the user in the directory the program was executed.
 
 ### Exceptional Flows:
-* **3b.** Critical syntax errors are detected during parsing.
+* **3a.** Critical syntax errors are detected during parsing.
   * The system halts the parsing process and displays an error message.
   * The user corrects the input and resubmits.
 
@@ -154,7 +141,7 @@
 
 ### Preconditions:
 * The user is defining BPMN elements (from UC1).
-* The user has opened the BPMN definition editor.
+* The user has opened the BPMN definition file (text file).
 
 ### Postconditions:
 * Pools and Lanes are incorporated into the BPMN definition, reflecting roles or organizational structures.
@@ -165,74 +152,16 @@
 3. The user assigns BPMN elements (Tasks, Events) to specific Lanes.
 4. The user continues with the BPMN process definition.
 5. The user submits the updated definition.
-6. The system validates the definition:
-   * Ensures Pools and Lanes are correctly defined.
-   * Verifies that elements are assigned to valid Lanes.
-7. If validation succeeds, the system incorporates Pools and Lanes into the definition.
+6. If parsing succeeds, the system incorporates Pools and Lanes into the definition.
 
 ### Alternative Flows:
 * **3a.** The user assigns an element to a non-existent Lane.
-  * The system highlights the issue.
+  * The system displays an error and displays the error line.
   * The user corrects the assignment or defines the missing Lane.
 
-### Exceptional Flows:
-* **6a.** Validation fails due to overlapping or invalid Lanes.
-  * The system warns the user about the conflict.
-  * The user resolves the issue and resubmits.
-
 ---
 
-# Use Case UC4 ~ Handle Data Objects and Data Stores
-
-### Extension of:
-* UC1 - Define BPMN Elements Using Human-Readable Language
-
-### Related Requirements:
-* As a user, I want to define Data Objects and Data Stores to represent data flow and storage within the BPMN model.
-
-### Initiating Actor:
-* User
-
-### Actor's Goal:
-* Represent data flow and storage in the process model.
-
-### Participating Actors:
-* None
-
-### Value:
-* Allows modeling of how data is utilized and stored throughout the process.
-
-### Preconditions:
-* The user is defining BPMN elements (from UC1).
-* The user has opened the BPMN definition editor.
-
-### Postconditions:
-* Data Objects and Data Stores are incorporated into the BPMN definition.
-
-### Flows of Events for Main Success Scenario:
-1. The user defines Data Objects using the DSL syntax.
-2. The user specifies attributes for Data Objects, such as names and types.
-3. The user defines Data Stores for persistent storage.
-4. The user associates Data Objects with BPMN elements (e.g., tasks that read/write data).
-5. The user continues with the BPMN process definition.
-6. The user submits the updated definition.
-7. The system validates the definition:
-   * Ensures Data Objects and Data Stores are correctly defined.
-   * Verifies that data associations are valid.
-8. If validation succeeds, the system incorporates the data elements into the definition.
-
-### Alternative Flows:
-* **2a.** The user omits mandatory attributes for Data Objects.
-  * The system prompts the user to provide the missing details.
-
-### Exceptional Flows:
-* **7a.** Data Objects are improperly associated with BPMN elements.
-  * The system highlights invalid associations.
-  * The user corrects the associations and resubmits.
-
----
-
-# Use Case UC5 ~ Add Support for Additional BPMN Events
+# Use Case UC4 ~ Add Support for Additional BPMN Events
 
 ### Extension of:
 * UC1 - Define BPMN Elements Using Human-Readable Language
@@ -265,14 +194,7 @@
 3. The user defines Error Events, detailing error handling actions.
 4. The user incorporates these events into the process flow.
 5. The user submits the updated definition.
-6. The system validates the definition:
-   * Checks that events are correctly defined.
-   * Ensures that event attributes are valid.
-7. If validation succeeds, the system incorporates the events into the process definition.
-
-### Alternative Flows:
-* **2a.** The user omits mandatory attributes for a Timer Event.
-  * The system prompts the user to provide the missing details.
+6. If parsing succeeds, the system incorporates the events into the process definition.
 
 ### Exceptional Flows:
 * **6a.** Events are improperly placed in the flow.
@@ -281,7 +203,7 @@
 
 ---
 
-# Use Case UC6 ~ Manage Complex BPMN Flows
+# Use Case UC5 ~ Manage Complex BPMN Flows
 
 ### Extension of:
 * UC1 - Define BPMN Elements Using Human-Readable Language
@@ -303,7 +225,7 @@
 
 ### Preconditions:
 * The user is defining BPMN elements (from UC1).
-* The user has opened the BPMN definition editor.
+* The user has opened the BPMN definition text file.
 
 ### Postconditions:
 * Complex flow elements are incorporated into the process definition.
@@ -313,26 +235,18 @@
 2. The user defines parallel tasks using gateways and synchronization points.
 3. The user integrates subprocesses and parallel tasks into the main flow.
 4. The user submits the updated definition.
-5. The system validates the definition:
-   * Ensures that subprocesses and parallel flows are defined correctly.
-   * Verifies that flows are logically consistent (e.g., no deadlocks).
-6. If validation succeeds, the system incorporates the complex flows into the definition.
+5. If parsing succeeds, the system incorporates the complex flows into the definition.
 
 ### Alternative Flows:
 * **2a.** A subprocess is defined without an end event.
   * The system warns the user and prompts for an end event.
 
-### Exceptional Flows:
-* **5a.** Deadlocks or infinite loops are detected.
-  * The system highlights the issues.
-  * The user resolves the problem and resubmits.
-
 ---
 
-# Use Case UC7 ~ Export BPMN Diagram in Visual Format
+# Use Case UC6 ~ Export BPMN Diagram in Visual Format
 
 ### Related Requirements:
-* As a user, I want to export the BPMN diagram to a visual format such as SVG or PNG, allowing me to view or share the diagram without specialized tools.
+* As a user, I want to export the BPMN diagram to a visual format such as SVG or PNG or PDF, allowing me to view or share the diagram without specialized tools.
 
 ### Initiating Actor:
 * User
@@ -349,22 +263,15 @@
 ### Preconditions:
 * The BPMN diagram has been generated successfully.
 * The process definition has been validated and processed.
+* The user provided the wanted file type as a parameter.
 
 ### Postconditions:
 * The user receives the BPMN diagram in the selected format.
 
 ### Flows of Events for Main Success Scenario:
-1. The user selects the option to export the BPMN diagram.
-2. The system presents available export formats (e.g., SVG, PNG).
-3. The user chooses the desired format.
-4. The system generates the visual representation of the BPMN diagram.
-5. The system validates the exported file to ensure accuracy.
-6. The user downloads or views the exported diagram.
-
-### Alternative Flows:
-* **3a.** The user selects multiple formats.
-  * The system generates the diagram in each format.
-  * The user downloads the files.
+1. The user provides the selected export format as a parameter when executing the program.
+2. The system generates the visual representation of the BPMN diagram.
+3. The user accesses the file in the directory the program was started.
 
 ### Exceptional Flows:
 * **5a.** The export process fails.
@@ -373,7 +280,7 @@
 
 ---
 
-# Use Case UC8 ~ Edit BPMN Definitions
+# Use Case UC7 ~ Edit BPMN Definitions
 
 ### Related Requirements:
 * As a user, I want to modify existing BPMN elements (tasks, events, gateways, etc.) to adjust or improve my process definition.
@@ -382,7 +289,7 @@
 * User
 
 ### Actor's Goal:
-* Update an existing BPMN process definition.
+* Update an existing BPMN process definition (text file).
 
 ### Participating Actors:
 * System
@@ -395,26 +302,22 @@
 * The user has access rights to edit the process.
 
 ### Postconditions:
-* The BPMN process definition is updated with the user's changes.
+* A new BPMN diagram is generated with the corresponding changes made.
 
 ### Flows of Events for Main Success Scenario:
-1. The user opens an existing BPMN process definition for editing.
-2. The system displays the current BPMN elements using DSL syntax.
-3. The user modifies BPMN elements or adds/removes elements as needed.
-4. The user submits the updated definition.
-5. The system validates the changes:
-   * Checks for syntax correctness.
-   * Ensures logical consistency in the flow.
-6. If validation succeeds, the system saves the updated definition.
+1. The user opens an existing BPMN process definition (text file) for editing.
+2. The user modifies BPMN elements or adds/removes elements as needed (rewrites the text file as needed).
+3. The user runs the program with the updated definition.
+4. If parsing succeeds, the system saves the updated definition.
 
 ### Alternative Flows:
-* **3a.** The user reverts to a previous version of the definition.
-  * The system restores the earlier version.
-  * The user continues editing or exits.
+* **3a.** The user reverts to a previous version of the definition (using git).
+  * The user reverts to a previous version by using their version control system.
+  * The user continues editing.
 
 ### Exceptional Flows:
 * **5a.** Validation fails due to syntax or logical errors.
-  * The system highlights the issues.
-  * The user corrects the errors and resubmits.
+  * The system displays an error and highlights the issues.
+  * The user corrects the errors and reruns the program.
 
 ---
