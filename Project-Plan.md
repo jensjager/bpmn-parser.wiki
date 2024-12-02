@@ -60,3 +60,17 @@ We gather feedback through regular meetings, email updates, live demonstrations,
 09.10 - 2h
 
 15.10 - 4h
+
+22.10 - 4h
+
+29.10 - 4h
+
+05.10 - 4h
+
+12.10 - 4h
+
+19.10 - 4h
+
+26.10 - 4h 
+
+Total: 44 hours.
