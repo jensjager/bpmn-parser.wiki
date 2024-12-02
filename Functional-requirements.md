@@ -28,7 +28,7 @@
 
 ### Must Haves
 1. **Define BPMN Process Using the Predefined DSL**
-   - *As a user, I want to define a BPMN process using a predefined human-readable DSL so that I can easily describe workflows with tasks, events, gateways, pools, lanes, data objects, and data stores.*
+   - *As a user, I want to define a BPMN process using a predefined human-readable DSL so that I can easily describe workflows with tasks, events, gateways, pools, lanes.*
    - Issue: [#35](https://github.com/jensjager/bpmn-parser/issues/35)
 
 2. **Validate DSL Input Files/Definitions**
@@ -105,14 +105,14 @@
    - *As a system, I want to convert the intermediate BPMN representation (with layout annotations) into a BPMN XML file so that users can access it in a standard format.*
    - Issue: [#33](https://github.com/jensjager/bpmn-parser/issues/33)
 
-2. **Ensure BPMN XML Conforms to Standards**
-   - *As a system, I want to ensure that the BPMN XML generated from the intermediate representation conforms to the official BPMN standards, so it is interoperable with other tools.*
-   - Issue: [#49](https://github.com/jensjager/bpmn-parser/issues/49)
-
 ### Should Haves
 1. **Export BPMN XML File to Visual Format (SVG or Another Format)**
    - *As a user, I want to export the BPMN XML file to a visual format like SVG, so I can view the diagrams directly without relying on specialized tools.*
    - Issue: [#50](https://github.com/jensjager/bpmn-parser/issues/50)
+
+2. **Ensure BPMN XML Conforms to Standards**
+   - *As a system, I want to ensure that the BPMN XML generated from the intermediate representation conforms to the official BPMN standards, so it is interoperable with other tools.*
+   - Issue: [#49](https://github.com/jensjager/bpmn-parser/issues/49)
 
 ---
 
