@@ -32,3 +32,22 @@ The code feels a bit cluttered, with functions like `main_handler` trying to han
 - We planned to check if the app’s features match the requirements, but backend setup issues blocked testing.
 - The frontend seemed functional and worked as expected.
 
+# Response
+Based on the feedback, we have addressed key areas to improve the project. Below is a summary:
+
+### 1. Code Structure  
+- Tests have been moved out of the `src/` directory.  
+- Unnecessary commented-out code has been removed.  
+- Modularized large enums for better readability.  
+- Estonian comments have been replaced with English equivalents.  
+
+### 2. Functionality  
+- Added more unit tests to improve coverage and validate syntax handling.  
+- Clarified usage instructions, including compilation steps, in the project wiki.  
+- Parsing error handling improved.  
+
+### 3. Documentation  
+- Added an installation guide and expanded explanations in the wiki to improve clarity.  
+- Provided clearer descriptions of the tool’s functionality.  
+
+Some issues, such as xml-builder integration, have been noted for future iterations.  
