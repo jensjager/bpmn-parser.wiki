@@ -10,3 +10,4 @@ Welcome to the bpmn-parser wiki!
 * [[Wireframe|https://github.com/jensjager/bpmn-parser/wiki/wireframe]]
 * [[Demo presentation slides|https://github.com/jensjager/bpmn-parser/wiki/Demo-presentation-slides]]
 * [[Peer review|https://github.com/jensjager/bpmn-parser/wiki/Peer-review]]
+* [[Installation and usage|https://github.com/jensjager/bpmn-parser/wiki/Installation-and-Usage]]
