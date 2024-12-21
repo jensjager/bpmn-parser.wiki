@@ -11,3 +11,4 @@ Welcome to the bpmn-parser wiki!
 * [[Demo presentation slides|https://github.com/jensjager/bpmn-parser/wiki/Demo-presentation-slides]]
 * [[Peer review|https://github.com/jensjager/bpmn-parser/wiki/Peer-review]]
 * [[Installation and usage|https://github.com/jensjager/bpmn-parser/wiki/Installation-and-Usage]]
+* [[Project Summary|https://github.com/jensjager/bpmn-parser/wiki/Project-Summary]]
